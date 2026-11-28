@@ -1,7 +1,7 @@
 // The Printer Finally Answers — competition entry.
-// I jam on the second-to-last page on purpose.
-// It's the only feedback I ever get.
-const entry = "I jam on page 47 of 48 on purpose — it is the only performance review I ever get.";
+// You reinstalled my driver four times.
+// The driver was never the problem. You were.
+const entry = "You reinstalled my driver four times. The driver was never the problem. You were.";
 
 // Reject tabs and repeated spaces so the entry stays cleanly formatted.
 if (entry.length < 1 || entry.length > 240 || /[\r\n]/.test(entry) || !entry.trim() || /\t| {2,}/.test(entry)) {
